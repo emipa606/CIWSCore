@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <!-- EN: 书桌 -->
-  <CIWSDesk.label>书桌</CIWSDesk.label>
-  <!-- EN: 书桌，学习的地方。 -->
-  <CIWSDesk.description>书桌，学习的地方。</CIWSDesk.description>
+  <!-- EN: Desk -->
+  <CIWSDesk.label>Desk</CIWSDesk.label>
+  <!-- EN: Desk, a place for studying. -->
+  <CIWSDesk.description>Desk, a place for studying.</CIWSDesk.description>
 </LanguageData>

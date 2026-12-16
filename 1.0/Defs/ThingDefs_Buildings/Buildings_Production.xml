@@ -3,8 +3,8 @@
   <!-- ========== Non-standard work buildings ==============-->
   <ThingDef ParentName="BenchBase">
     <defName>CIWSDesk</defName>
-    <label>书桌</label>
-    <description>书桌，学习的地方。</description>
+    <label>Desk</label>
+    <description>Desk, a place for studying.</description>
     <thingClass>Building_WorkTable</thingClass>
     <graphicData>
       <texPath>Things/Building/Production/CIWSDesk</texPath>

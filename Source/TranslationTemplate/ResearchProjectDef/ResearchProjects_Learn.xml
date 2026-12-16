@@ -1,51 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <!-- EN: 近防系统-学习 -->
-  <CIWS_Learn.label>近防系统-学习</CIWS_Learn.label>
-  <!-- EN: 学无止境，努力吧少年。 -->
-  <CIWS_Learn.description>学无止境，努力吧少年。</CIWS_Learn.description>
-  <!-- EN: 近防系统-驯兽课程 -->
-  <CIWS_LearnAnimals.label>近防系统-驯兽课程</CIWS_LearnAnimals.label>
-  <!-- EN: 相当龙骑士的来。 -->
-  <CIWS_LearnAnimals.description>相当龙骑士的来。</CIWS_LearnAnimals.description>
-  <!-- EN: 近防系统-艺术课程 -->
-  <CIWS_LearnArtistic.label>近防系统-艺术课程</CIWS_LearnArtistic.label>
-  <!-- EN: 艺术来源于生活而高于生活。 -->
-  <CIWS_LearnArtistic.description>艺术来源于生活而高于生活。</CIWS_LearnArtistic.description>
-  <!-- EN: 近防系统-建筑课程 -->
-  <CIWS_LearnConstruction.label>近防系统-建筑课程</CIWS_LearnConstruction.label>
-  <!-- EN: 万丈高楼平地起，先学打地基吧。 -->
-  <CIWS_LearnConstruction.description>万丈高楼平地起，先学打地基吧。</CIWS_LearnConstruction.description>
-  <!-- EN: 近防系统-烹饪课程 -->
-  <CIWS_LearnCooking.label>近防系统-烹饪课程</CIWS_LearnCooking.label>
-  <!-- EN: 饿死的厨子三百斤，前途是光明的。 -->
-  <CIWS_LearnCooking.description>饿死的厨子三百斤，前途是光明的。</CIWS_LearnCooking.description>
-  <!-- EN: 近防系统-手工课程 -->
-  <CIWS_LearnCrafting.label>近防系统-手工课程</CIWS_LearnCrafting.label>
-  <!-- EN: 给我一块泥巴，我给你搓个老婆。 -->
-  <CIWS_LearnCrafting.description>给我一块泥巴，我给你搓个老婆。</CIWS_LearnCrafting.description>
-  <!-- EN: 近防系统-医疗课程 -->
-  <CIWS_LearnMedicine.label>近防系统-医疗课程</CIWS_LearnMedicine.label>
-  <!-- EN: 医生治病不治命。 -->
-  <CIWS_LearnMedicine.description>医生治病不治命。</CIWS_LearnMedicine.description>
-  <!-- EN: 近防系统-格斗课程 -->
-  <CIWS_LearnMelee.label>近防系统-格斗课程</CIWS_LearnMelee.label>
-  <!-- EN: 一寸长一寸强知道吗。 -->
-  <CIWS_LearnMelee.description>一寸长一寸强知道吗。</CIWS_LearnMelee.description>
-  <!-- EN: 近防系统-采矿课程 -->
-  <CIWS_LearnMining.label>近防系统-采矿课程</CIWS_LearnMining.label>
-  <!-- EN: 采矿需要耐心，先把这块煤洗干净吧。 -->
-  <CIWS_LearnMining.description>采矿需要耐心，先把这块煤洗干净吧。</CIWS_LearnMining.description>
-  <!-- EN: 近防系统-种植课程 -->
-  <CIWS_LearnPlants.label>近防系统-种植课程</CIWS_LearnPlants.label>
-  <!-- EN: 面朝黄土背朝天，种地也要学习先。 -->
-  <CIWS_LearnPlants.description>面朝黄土背朝天，种地也要学习先。</CIWS_LearnPlants.description>
-  <!-- EN: 近防系统-射击课程 -->
-  <CIWS_LearnShooting.label>近防系统-射击课程</CIWS_LearnShooting.label>
-  <!-- EN: 三点一线懂吗。 -->
-  <CIWS_LearnShooting.description>三点一线懂吗。</CIWS_LearnShooting.description>
-  <!-- EN: 近防系统-社交课程 -->
-  <CIWS_LearnSocial.label>近防系统-社交课程</CIWS_LearnSocial.label>
-  <!-- EN: 人心难测，海水难量。 -->
-  <CIWS_LearnSocial.description>人心难测，海水难量。</CIWS_LearnSocial.description>
+  <!-- EN: Close-In Weapon System - Learning -->
+  <CIWS_Learn.label>Close-In Weapon System - Learning</CIWS_Learn.label>
+  <!-- EN: Learning is a never-ending journey—keep striving, young one. -->
+  <CIWS_Learn.description>Learning is a never-ending journey—keep striving, young one.</CIWS_Learn.description>
+  <!-- EN: Close-Quarters Defense System - Beast Taming Course -->
+  <CIWS_LearnAnimals.label>Close-Quarters Defense System - Beast Taming Course</CIWS_LearnAnimals.label>
+  <!-- EN: It’s quite the dragon rider. -->
+  <CIWS_LearnAnimals.description>It’s quite the dragon rider.</CIWS_LearnAnimals.description>
+  <!-- EN: Close-In Weapon System - Art Course -->
+  <CIWS_LearnArtistic.label>Close-In Weapon System - Art Course</CIWS_LearnArtistic.label>
+  <!-- EN: Art is derived from life but transcends it. -->
+  <CIWS_LearnArtistic.description>Art is derived from life but transcends it.</CIWS_LearnArtistic.description>
+  <!-- EN: Close-In Weapon System - Construction Course -->
+  <CIWS_LearnConstruction.label>Close-In Weapon System - Construction Course</CIWS_LearnConstruction.label>
+  <!-- EN: A towering building starts from the ground up—so let’s start by learning how to lay the foundation. -->
+  <CIWS_LearnConstruction.description>A towering building starts from the ground up—so let’s start by learning how to lay the foundation.</CIWS_LearnConstruction.description>
+  <!-- EN: Close-In Weapon System - Cooking Course -->
+  <CIWS_LearnCooking.label>Close-In Weapon System - Cooking Course</CIWS_LearnCooking.label>
+  <!-- EN: A starving cook weighs 300 jin, but the future is bright. -->
+  <CIWS_LearnCooking.description>A starving cook weighs 300 jin, but the future is bright.</CIWS_LearnCooking.description>
+  <!-- EN: Close-In Weapon System - Crafting Course -->
+  <CIWS_LearnCrafting.label>Close-In Weapon System - Crafting Course</CIWS_LearnCrafting.label>
+  <!-- EN: Give me a lump of clay, and I’ll mold you a wife. -->
+  <CIWS_LearnCrafting.description>Give me a lump of clay, and I’ll mold you a wife.</CIWS_LearnCrafting.description>
+  <!-- EN: Close-In Defense System - Medical Course -->
+  <CIWS_LearnMedicine.label>Close-In Defense System - Medical Course</CIWS_LearnMedicine.label>
+  <!-- EN: Doctors treat illnesses, not fate. -->
+  <CIWS_LearnMedicine.description>Doctors treat illnesses, not fate.</CIWS_LearnMedicine.description>
+  <!-- EN: Close-Quarters Defense System - Hand-to-Hand Combat Course -->
+  <CIWS_LearnMelee.label>Close-Quarters Defense System - Hand-to-Hand Combat Course</CIWS_LearnMelee.label>
+  <!-- EN: You know what they say: the longer it is, the stronger it is. -->
+  <CIWS_LearnMelee.description>You know what they say: the longer it is, the stronger it is.</CIWS_LearnMelee.description>
+  <!-- EN: Close-In Weapon System - Mining Course -->
+  <CIWS_LearnMining.label>Close-In Weapon System - Mining Course</CIWS_LearnMining.label>
+  <!-- EN: Mining takes patience—let’s start by cleaning this piece of coal. -->
+  <CIWS_LearnMining.description>Mining takes patience—let’s start by cleaning this piece of coal.</CIWS_LearnMining.description>
+  <!-- EN: Close-In Weapon System - Farming Course -->
+  <CIWS_LearnPlants.label>Close-In Weapon System - Farming Course</CIWS_LearnPlants.label>
+  <!-- EN: With your face to the yellow earth and your back to the sky, even farming requires learning first. -->
+  <CIWS_LearnPlants.description>With your face to the yellow earth and your back to the sky, even farming requires learning first.</CIWS_LearnPlants.description>
+  <!-- EN: Close-In Weapon System - Firearms Training -->
+  <CIWS_LearnShooting.label>Close-In Weapon System - Firearms Training</CIWS_LearnShooting.label>
+  <!-- EN: "Three points in a line," get it? -->
+  <CIWS_LearnShooting.description>"Three points in a line," get it?</CIWS_LearnShooting.description>
+  <!-- EN: Close-In Weapon System - Social Course -->
+  <CIWS_LearnSocial.label>Close-In Weapon System - Social Course</CIWS_LearnSocial.label>
+  <!-- EN: The human heart is unfathomable, and the sea is immeasurable. -->
+  <CIWS_LearnSocial.description>The human heart is unfathomable, and the sea is immeasurable.</CIWS_LearnSocial.description>
 </LanguageData>

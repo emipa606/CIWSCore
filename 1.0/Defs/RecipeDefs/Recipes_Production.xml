@@ -2,9 +2,9 @@
 <Defs>
   <RecipeDef>
     <defName>Make_CIWSNutrition</defName>
-    <label>祈祷应急食物</label>
-    <description>祈祷应急食物</description>
-    <jobString>少女祈祷中.</jobString>
+    <label>Prayer Emergency Rations</label>
+    <description>Prayer Emergency Rations</description>
+    <jobString>A young girl is praying.</jobString>
     <workAmount>2500</workAmount>
     <workSpeedStat>CookSpeed</workSpeedStat>
     <effectWorking>Cook</effectWorking>
@@ -24,9 +24,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>Make_CIWSSmokeleaf</defName>
-    <label>制作十份大麻烟</label>
-    <description>制作十份大麻烟。</description>
-    <jobString>制作十份大麻烟.</jobString>
+    <label>Make ten joints</label>
+    <description>Make ten joints.</description>
+    <jobString>Make ten joints.</jobString>
     <workAmount>2400</workAmount>
     <workSpeedStat>DrugCookingSpeed</workSpeedStat>
     <effectWorking>Cook</effectWorking>
@@ -67,9 +67,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>MakeFuhefei</defName>
-    <label>用尸体制作复合肥</label>
-    <description>用尸体制作复合肥。</description>
-    <jobString>制作中。</jobString>
+    <label>make compound fertilizer</label>
+    <description>The compound fertilizer is made with the corpse.</description>
+    <jobString>making.</jobString>
     <workAmount>250</workAmount>
     <effectWorking>Smelt</effectWorking>
     <soundWorking>Recipe_Smelt</soundWorking>
@@ -136,9 +136,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>MakeMutoFuhefei</defName>
-    <label>用木头制作复合肥</label>
-    <description>用木头制作复合肥。</description>
-    <jobString>制作中。</jobString>
+    <label>Make compound fertilizer using wood</label>
+    <description>Make compound fertilizer from wood.</description>
+    <jobString>In progress.</jobString>
     <workAmount>250</workAmount>
     <effectWorking>Smelt</effectWorking>
     <soundWorking>Recipe_Smelt</soundWorking>
@@ -177,9 +177,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>MakeErHaoYaoJi</defName>
-    <label>提炼二号药剂</label>
-    <description>提炼二号药剂。</description>
-    <jobString>提炼中。</jobString>
+    <label>Extract Potion No. 2</label>
+    <description>Brew Potion No. 2.</description>
+    <jobString>In progress.</jobString>
     <workAmount>1500</workAmount>
     <effectWorking>Cook</effectWorking>
     <workSkill>Intellectual</workSkill>
@@ -212,9 +212,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>MakeSanHaoYaoJi</defName>
-    <label>提炼三号药剂</label>
-    <description>提炼三号药剂。</description>
-    <jobString>提炼中。</jobString>
+    <label>Extract Potion No. 3</label>
+    <description>Brew Potion No. 3.</description>
+    <jobString>In progress.</jobString>
     <workAmount>2000</workAmount>
     <effectWorking>Cook</effectWorking>
     <workSkill>Intellectual</workSkill>
@@ -247,9 +247,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>MakeShiYiHaoYaoJi</defName>
-    <label>提炼十一号药剂</label>
-    <description>提炼十一号药剂。</description>
-    <jobString>提炼中。</jobString>
+    <label>Extracting Potion No. 11</label>
+    <description>Brew Potion No. 11.</description>
+    <jobString>In progress.</jobString>
     <workAmount>2000</workAmount>
     <effectWorking>Cook</effectWorking>
     <workSkill>Intellectual</workSkill>
@@ -282,9 +282,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>MakeWuHaoYaoJi</defName>
-    <label>提炼五号药剂</label>
-    <description>提炼五号药剂。</description>
-    <jobString>提炼中。</jobString>
+    <label>Extract Serum No. 5</label>
+    <description>Brew Potion No. 5.</description>
+    <jobString>In progress.</jobString>
     <workAmount>2000</workAmount>
     <effectWorking>Cook</effectWorking>
     <workSkill>Intellectual</workSkill>
@@ -317,9 +317,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>MakeTenBaiYaoFen</defName>
-    <label>制作十份白药粉</label>
-    <description>制作十份白药粉。</description>
-    <jobString>制作中。</jobString>
+    <label>Craft ten units of white powder</label>
+    <description>Craft ten units of white powder.</description>
+    <jobString>In progress.</jobString>
     <workSpeedStat>CookSpeed</workSpeedStat>
     <effectWorking>Cook</effectWorking>
     <workSkill>Intellectual</workSkill>
@@ -352,10 +352,10 @@
   </RecipeDef>
   <RecipeDef>
     <defName>AddErHaoYaoJi</defName>
-    <label>灌注二号药剂</label>
-    <description>灌注二号药剂。</description>
+    <label>Inject Serum No. 2</label>
+    <description>Administer Serum No. 2.</description>
     <workerClass>Recipe_AdministerUsableItem</workerClass>
-    <jobString>灌注二号药剂。</jobString>
+    <jobString>Administer Serum No. 2.</jobString>
     <targetsBodyPart>false</targetsBodyPart>
     <anesthetize>false</anesthetize>
     <workAmount>600</workAmount>
@@ -428,10 +428,10 @@
   </RecipeDef>
   <RecipeDef>
     <defName>AddSanHaoYaoJi</defName>
-    <label>灌注三号药剂</label>
-    <description>灌注三号药剂。</description>
+    <label>Inject Serum No. 3</label>
+    <description>Administer Serum No. 3.</description>
     <workerClass>Recipe_AdministerUsableItem</workerClass>
-    <jobString>灌注三号药剂。</jobString>
+    <jobString>Administer Serum No. 3.</jobString>
     <targetsBodyPart>false</targetsBodyPart>
     <anesthetize>false</anesthetize>
     <workAmount>600</workAmount>
@@ -504,10 +504,10 @@
   </RecipeDef>
   <RecipeDef>
     <defName>AddShiYiHaoYaoJi</defName>
-    <label>灌注十一号药剂</label>
-    <description>灌注十一号药剂。</description>
+    <label>Inject Serum No. 11</label>
+    <description>Administer Serum No. 11.</description>
     <workerClass>Recipe_AdministerUsableItem</workerClass>
-    <jobString>灌注十一号药剂。</jobString>
+    <jobString>Administer Serum No. 11.</jobString>
     <targetsBodyPart>false</targetsBodyPart>
     <anesthetize>false</anesthetize>
     <workAmount>600</workAmount>
@@ -580,9 +580,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>MakeHai3Yetai</defName>
-    <label>提炼氦3燃料</label>
-    <description>用尸体提炼氦3燃料。</description>
-    <jobString>提炼中。</jobString>
+    <label>refine helium 3 fuel</label>
+    <description>A corpse is used to extract 3 fuel of helium.</description>
+    <jobString>Refining.</jobString>
     <workAmount>2500</workAmount>
     <effectWorking>Smelt</effectWorking>
     <soundWorking>Recipe_Smelt</soundWorking>
@@ -624,9 +624,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>HechengHai3Yetai</defName>
-    <label>合成氦3燃料</label>
-    <description>用铀矿石合成氦3燃料。</description>
-    <jobString>合成中。</jobString>
+    <label>synthesis helium 3 fuel</label>
+    <description>Synthesis of helium 3 fuel with uranium ore.</description>
+    <jobString>Synthesis.</jobString>
     <workAmount>2500</workAmount>
     <effectWorking>Smelt</effectWorking>
     <soundWorking>Recipe_Smelt</soundWorking>
@@ -746,9 +746,9 @@
  -->
   <RecipeDef>
     <defName>MakeShimoxi</defName>
-    <label>提炼石墨烯</label>
-    <description>提炼石墨烯。</description>
-    <jobString>正在提炼石墨烯。</jobString>
+    <label>extraction graphene</label>
+    <description>extraction graphene.</description>
+    <jobString>extraction.</jobString>
     <workAmount>800</workAmount>
     <effectWorking>Smelt</effectWorking>
     <soundWorking>Recipe_Smelt</soundWorking>
@@ -829,9 +829,9 @@
 	</RecipeDef> -->
   <RecipeDef ParentName="MakeStoneBlocksBase">
     <defName>MakeCIWSSandsAny</defName>
-    <label>制作建筑沙</label>
-    <description>用石头粉碎制作建筑用沙。</description>
-    <jobString>正在制作建筑沙。</jobString>
+    <label>Building Sand</label>
+    <description>Use a stone crusher to make construction sand.</description>
+    <jobString>Building sand is currently being produced.</jobString>
     <workAmount>600</workAmount>
     <workSpeedStat>SmeltingSpeed</workSpeedStat>
     <workSkillLearnFactor>0.3</workSkillLearnFactor>
@@ -861,9 +861,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>MakeShengLiao</defName>
-    <label>制作水泥生料</label>
-    <description>制作水泥生料，用于煅烧核电水泥的原料。</description>
-    <jobString>正在制作水泥生料。</jobString>
+    <label>Crafting Cement Raw Materials</label>
+    <description>Craft cement raw material, which is used as a raw material for calcining nuclear cement.</description>
+    <jobString>Producing cement raw materials.</jobString>
     <workAmount>1600</workAmount>
     <workSpeedStat>SmeltingSpeed</workSpeedStat>
     <effectWorking>Smelt</effectWorking>
@@ -910,9 +910,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>MakeCIWS_ShuiNi</defName>
-    <label>锻造核电水泥</label>
-    <description>使用水泥生料锻造核电水泥。</description>
-    <jobString>锻造中。</jobString>
+    <label>Forging Nuclear Power Cement</label>
+    <description>Use cement ore to craft nuclear cement.</description>
+    <jobString>Currently being crafted.</jobString>
     <workAmount>1200</workAmount>
     <effectWorking>Smelt</effectWorking>
     <soundWorking>Recipe_Smelt</soundWorking>

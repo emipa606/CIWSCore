@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!-- Medicine -->
   <CIWSSanQiFen.label>三七粉</CIWSSanQiFen.label>
@@ -10,4 +10,8 @@
   <!-- EN: 用三七粉等材料秘制的粉末，止血效果优秀，虽然不及闪耀世界药物，但是胜在制作方便。 -->
   <!-- EN: 三七粉 -->
   <!-- EN: “三七粉”是植物三七的根茎制品，是用三七主根打成的粉。 -->
+  <!-- EN: white powder -->
+  <!-- EN: With the powder made of Notoginseng powder and other materials, the effect of hemostasis is excellent, although it is less than the sparkling of the world medicine, but it is more convenient to make. -->
+  <!-- EN: notoginseng powder -->
+  <!-- EN: "notoginseng powder" is the rhizomatous products of plant notoginseng, and it is the powder made with notoginseng main roots. -->
 </LanguageData>

@@ -2,9 +2,9 @@
 <Defs>
   <RecipeDef>
     <defName>Make_CIWSVegetarianKibble</defName>
-    <label>制作素食粗饲料</label>
-    <description>用植物原料制作动物粗饲料。</description>
-    <jobString>正在制作素食粗饲料。</jobString>
+    <label>Crafting Vegetarian Roughage</label>
+    <description>Craft animal roughage using plant-based ingredients.</description>
+    <jobString>Vegetarian roughage is being produced.</jobString>
     <workAmount>450</workAmount>
     <workSpeedStat>CookSpeed</workSpeedStat>
     <effectWorking>Cook</effectWorking>
@@ -56,9 +56,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>Make_CIWSHundredVegetarianKibble</defName>
-    <label>批量制作素食粗饲料</label>
-    <description>用植物原料制作动物粗饲料。</description>
-    <jobString>正在批量制作素食粗饲料。</jobString>
+    <label>Batch-Produce Vegetarian Roughage</label>
+    <description>Craft animal roughage using plant-based ingredients.</description>
+    <jobString>Batch-producing vegetarian roughage.</jobString>
     <workAmount>1350</workAmount>
     <workSpeedStat>CookSpeed</workSpeedStat>
     <effectWorking>Cook</effectWorking>

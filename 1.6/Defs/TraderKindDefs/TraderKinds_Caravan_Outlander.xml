@@ -2,7 +2,7 @@
 <Defs>
   <TraderKindDef>
     <defName>CIWS_Caravan_Outlander_Exotic</defName>
-    <label>近防贸易公司</label>
+    <label>CIWS Trading Company</label>
     <commonality>1</commonality>
     <stockGenerators>
       <li Class="StockGenerator_SingleDef">

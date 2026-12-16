@@ -2,9 +2,9 @@
 <Defs>
   <RecipeDef>
     <defName>LearnShooting</defName>
-    <label>学习射击</label>
-    <description>学习射击。</description>
-    <jobString>正在学习射击。</jobString>
+    <label>Learn to Shoot</label>
+    <description>Learn to shoot.</description>
+    <jobString>Learning to shoot.</jobString>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <!-- <requiredGiverWorkType>Cooking</requiredGiverWorkType> -->
     <effectWorking>Research</effectWorking>
@@ -25,9 +25,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>LearnMelee</defName>
-    <label>学习格斗</label>
-    <description>学习格斗。</description>
-    <jobString>正在学习格斗。</jobString>
+    <label>Learn to Fight</label>
+    <description>Learn to fight.</description>
+    <jobString>Learning to fight.</jobString>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <effectWorking>Research</effectWorking>
     <targetCountAdjustment>25</targetCountAdjustment>
@@ -47,9 +47,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>LearnConstruction</defName>
-    <label>学习建造</label>
-    <description>学习建造。</description>
-    <jobString>正在学习建造。</jobString>
+    <label>Learn to Build</label>
+    <description>Learn to build.</description>
+    <jobString>Learning to build.</jobString>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <effectWorking>Research</effectWorking>
     <targetCountAdjustment>25</targetCountAdjustment>
@@ -69,9 +69,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>LearnMining</defName>
-    <label>学习采矿</label>
-    <description>学习采矿。</description>
-    <jobString>正在学习采矿。</jobString>
+    <label>Learn Mining</label>
+    <description>Learn mining.</description>
+    <jobString>Learning how to mine.</jobString>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <effectWorking>Research</effectWorking>
     <targetCountAdjustment>25</targetCountAdjustment>
@@ -91,9 +91,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>LearnCooking</defName>
-    <label>学习烹饪</label>
-    <description>学习烹饪。</description>
-    <jobString>正在学习烹饪。</jobString>
+    <label>Learn to Cook</label>
+    <description>Learn to cook.</description>
+    <jobString>Learning to cook.</jobString>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <effectWorking>Research</effectWorking>
     <targetCountAdjustment>25</targetCountAdjustment>
@@ -113,9 +113,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>LearnPlants</defName>
-    <label>学习种植</label>
-    <description>学习种植。</description>
-    <jobString>正在学习种植。</jobString>
+    <label>Learn to Grow Crops</label>
+    <description>Learn how to grow crops.</description>
+    <jobString>Learning how to grow crops.</jobString>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <effectWorking>Research</effectWorking>
     <targetCountAdjustment>25</targetCountAdjustment>
@@ -135,9 +135,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>LearnAnimals</defName>
-    <label>学习驯兽</label>
-    <description>学习驯兽。</description>
-    <jobString>正在学习驯兽。</jobString>
+    <label>Learn Animal Training</label>
+    <description>Learn Animal Training.</description>
+    <jobString>Learning animal training.</jobString>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <effectWorking>Research</effectWorking>
     <targetCountAdjustment>25</targetCountAdjustment>
@@ -157,9 +157,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>LearnCrafting</defName>
-    <label>学习手工</label>
-    <description>学习手工。</description>
-    <jobString>正在学习手工。</jobString>
+    <label>Learning Crafts</label>
+    <description>Learn to craft.</description>
+    <jobString>Learning crafting.</jobString>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <effectWorking>Research</effectWorking>
     <targetCountAdjustment>25</targetCountAdjustment>
@@ -179,9 +179,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>LearnArtistic</defName>
-    <label>学习艺术</label>
-    <description>学习艺术。</description>
-    <jobString>正在学习艺术。</jobString>
+    <label>Learning Art</label>
+    <description>Study art.</description>
+    <jobString>I'm studying art.</jobString>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <effectWorking>Research</effectWorking>
     <targetCountAdjustment>25</targetCountAdjustment>
@@ -201,9 +201,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>LearnMedicine</defName>
-    <label>学习医疗</label>
-    <description>学习医疗。</description>
-    <jobString>正在学习医疗。</jobString>
+    <label>Study Medicine</label>
+    <description>Study medicine.</description>
+    <jobString>Currently studying medicine.</jobString>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <effectWorking>Research</effectWorking>
     <targetCountAdjustment>25</targetCountAdjustment>
@@ -223,9 +223,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>LearnSocial</defName>
-    <label>学习社交</label>
-    <description>学习社交。</description>
-    <jobString>正在学习社交。</jobString>
+    <label>Learning Social Skills</label>
+    <description>Learn social skills.</description>
+    <jobString>Learning to socialize.</jobString>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <effectWorking>Research</effectWorking>
     <targetCountAdjustment>25</targetCountAdjustment>
@@ -245,9 +245,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>LearnIntellectual</defName>
-    <label>学习知识</label>
-    <description>学习知识。</description>
-    <jobString>正在学习知识。</jobString>
+    <label>Learning</label>
+    <description>Learn new things.</description>
+    <jobString>Learning new things.</jobString>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <effectWorking>Research</effectWorking>
     <targetCountAdjustment>25</targetCountAdjustment>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <LearnShooting.label>学习射击</LearnShooting.label>
   <LearnShooting.description>学习射击。</LearnShooting.description>
@@ -73,4 +73,40 @@
   <!-- EN: 学习社交 -->
   <!-- EN: 学习社交。 -->
   <!-- EN: 正在学习社交。 -->
+  <!-- EN: Learn Animal Training -->
+  <!-- EN: Learn Animal Training. -->
+  <!-- EN: Learning animal training. -->
+  <!-- EN: Learning Art -->
+  <!-- EN: Study art. -->
+  <!-- EN: I'm studying art. -->
+  <!-- EN: Learn to Build -->
+  <!-- EN: Learn to build. -->
+  <!-- EN: Learning to build. -->
+  <!-- EN: Learn to Cook -->
+  <!-- EN: Learn to cook. -->
+  <!-- EN: Learning to cook. -->
+  <!-- EN: Learning Crafts -->
+  <!-- EN: Learn to craft. -->
+  <!-- EN: Learning crafting. -->
+  <!-- EN: Learning -->
+  <!-- EN: Learn new things. -->
+  <!-- EN: Learning new things. -->
+  <!-- EN: Study Medicine -->
+  <!-- EN: Study medicine. -->
+  <!-- EN: Currently studying medicine. -->
+  <!-- EN: Learn to Fight -->
+  <!-- EN: Learn to fight. -->
+  <!-- EN: Learning to fight. -->
+  <!-- EN: Learn Mining -->
+  <!-- EN: Learn mining. -->
+  <!-- EN: Learning how to mine. -->
+  <!-- EN: Learn to Grow Crops -->
+  <!-- EN: Learn how to grow crops. -->
+  <!-- EN: Learning how to grow crops. -->
+  <!-- EN: Learn to Shoot -->
+  <!-- EN: Learn to shoot. -->
+  <!-- EN: Learning to shoot. -->
+  <!-- EN: Learning Social Skills -->
+  <!-- EN: Learn social skills. -->
+  <!-- EN: Learning to socialize. -->
 </LanguageData>

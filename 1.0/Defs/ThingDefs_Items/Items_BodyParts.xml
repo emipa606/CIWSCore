@@ -2,8 +2,8 @@
 <Defs>
   <ThingDef ParentName="BodyPartArtificialBase">
     <defName>CIWSNamiAI</defName>
-    <label>纳米机器人</label>
-    <description>纳米级的通用机器人，在血液中工作，能增强宿主的意识，视觉，操作及血液过滤。</description>
+    <label>Nanorobots</label>
+    <description>Nanoscale general-purpose robots that operate within the bloodstream, enhancing the host’s consciousness, vision, motor functions, and blood filtration.</description>
     <graphicData>
       <texPath>Things/Item/Health/HealthItemBionic</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -18,8 +18,8 @@
   </ThingDef>
   <ThingDef ParentName="BodyPartArtificialBase">
     <defName>CIWSFanyiJiaya</defName>
-    <label>语言翻译假牙</label>
-    <description>在一颗普通的假牙里面植入了微型语言翻译设备，砍价利器。</description>
+    <label>Language translation: dentures</label>
+    <description>A miniature language translation device implanted inside an ordinary false tooth—a powerful tool for haggling.</description>
     <graphicData>
       <texPath>Things/Item/Health/HealthItemBionic</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -34,8 +34,8 @@
   </ThingDef>
   <ThingDef ParentName="BodyPartArtificialBase">
     <defName>CIWSZhinengTui</defName>
-    <label>智能仿生腿</label>
-    <description>结合人体工学和罗罗公司出品的MB62引擎制作而成，动力强劲。</description>
+    <label>Smart Bionic Leg</label>
+    <description>Designed with ergonomics in mind and powered by Rolls-Royce’s MB62 engine, it delivers powerful performance.</description>
     <graphicData>
       <texPath>Things/Item/Health/HealthItemBionic</texPath>
       <graphicClass>Graphic_Single</graphicClass>

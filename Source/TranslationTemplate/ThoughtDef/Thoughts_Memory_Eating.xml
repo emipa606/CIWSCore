@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <!-- EN: 莫名开心 -->
-  <AteRawKaixin.stages.0.label>莫名开心</AteRawKaixin.stages.0.label>
-  <!-- EN: 突然开心起来，这个果子味道不错。 -->
-  <AteRawKaixin.stages.0.description>突然开心起来，这个果子味道不错。</AteRawKaixin.stages.0.description>
+  <!-- EN: Inexplicable happiness -->
+  <AteRawKaixin.stages.Inexplicable_happiness.label>Inexplicable happiness</AteRawKaixin.stages.Inexplicable_happiness.label>
+  <!-- EN: All of a sudden, the fruit tastes good. -->
+  <AteRawKaixin.stages.Inexplicable_happiness.description>All of a sudden, the fruit tastes good.</AteRawKaixin.stages.Inexplicable_happiness.description>
 </LanguageData>

@@ -2,9 +2,9 @@
 <Defs>
   <ThingDef ParentName="ResourceBase">
     <defName>Hai3Yetai</defName>
-    <label>氦3燃料罐</label>
+    <label>Helium 3 fuel tank</label>
     <thingClass>ThingWithComps</thingClass>
-    <description>新能源，可以用于核聚变燃料。高压危险，难以保存。</description>
+    <description>New energy can be used for nuclear fusion fuel. High pressure is dangerous and difficult to preserve.</description>
     <graphicData>
       <texPath>Things/Item/Resource/Hai3yetai</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -24,9 +24,9 @@
   </ThingDef>
   <ThingDef ParentName="ResourceBase">
     <defName>Fuhefei</defName>
-    <label>复合肥</label>
+    <label>compound fertilizer</label>
     <thingClass>ThingWithComps</thingClass>
-    <description>复合肥。</description>
+    <description>compound fertilizer.</description>
     <graphicData>
       <texPath>Things/Item/Resource/fuhefei</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -46,9 +46,9 @@
   </ThingDef>
   <ThingDef ParentName="ResourceBase">
     <defName>ErHaoYaoJi</defName>
-    <label>二号药剂</label>
+    <label>Pharmacy No. 1</label>
     <thingClass>ThingWithComps</thingClass>
-    <description>可以治疗殖民者和动物各种外伤和疾病。</description>
+    <description>Potion No. 1.</description>
     <graphicData>
       <texPath>Things/Item/Resource/ErHaoYaoJi</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -89,9 +89,9 @@
   </ThingDef>
   <ThingDef ParentName="ResourceBase">
     <defName>SanHaoYaoJi</defName>
-    <label>三号药剂</label>
+    <label>Pharmacy No. 2</label>
     <thingClass>ThingWithComps</thingClass>
-    <description>比二号药剂更强力，可以治疗殖民者和动物各种外伤和疾病。</description>
+    <description>Potion No. 2.</description>
     <graphicData>
       <texPath>Things/Item/Resource/SanHaoYaoJi</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -132,9 +132,9 @@
   </ThingDef>
   <ThingDef ParentName="ResourceBase">
     <defName>ShiYiHaoYaoJi</defName>
-    <label>十一号药剂</label>
+    <label>Pharmacy No. 3</label>
     <thingClass>ThingWithComps</thingClass>
-    <description>活在最佳年龄。感谢黑衣☆诡夜的贴图支持。</description>
+    <description>Potion No. 3.</description>
     <graphicData>
       <texPath>Things/Item/Resource/ShiYiHaoYaoJi</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -218,9 +218,9 @@
 	</ThingDef> -->
   <ThingDef ParentName="ResourceBase">
     <defName>WuHaoYaoJi</defName>
-    <label>五号药剂</label>
+    <label>Pharmacy No. 5</label>
     <thingClass>ThingWithComps</thingClass>
-    <description>五号药剂。</description>
+    <description>Potion No. 5.</description>
     <graphicData>
       <texPath>Things/Item/Resource/WuHaoYaoJi</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -263,8 +263,8 @@
   </ThingDef>
   <ThingDef ParentName="ResourceBase">
     <defName>CIWSSands</defName>
-    <label>建筑沙</label>
-    <description>制作水泥生料的沙子。</description>
+    <label>Building sand</label>
+    <description>A sand made of cement raw material.</description>
     <graphicData>
       <texPath>Things/Item/Resource/CIWSSands</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -285,8 +285,8 @@
   </ThingDef>
   <ThingDef ParentName="ResourceBase">
     <defName>ShuiNiShengLiao</defName>
-    <label>水泥生料</label>
-    <description>水泥生料。</description>
+    <label>cement raw meal</label>
+    <description>Cement raw material.</description>
     <graphicData>
       <texPath>Things/Item/Resource/ShuiNiShengLiao</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -306,8 +306,8 @@
   </ThingDef>
   <ThingDef ParentName="ResourceBase">
     <defName>CIWS_ShuiNi</defName>
-    <label>核电水泥</label>
-    <description>用于建筑核电站的专用水泥。</description>
+    <label>cement</label>
+    <description>For building crownnatural cement.</description>
     <graphicData>
       <texPath>Things/Item/Resource/ShuiNi</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -347,8 +347,8 @@
   </ThingDef>
   <ThingDef ParentName="ResourceBase">
     <defName>CIWS_XuKeZheng</defName>
-    <label>生产许可证（白雪公主的新衣）</label>
-    <description>授权制作白雪公主的新衣，一衣一号，严格监管，拒绝山寨，从我做起。</description>
+    <label>Production license (Snow White's new clothes)</label>
+    <description>Authorize the making of Snow White's new clothes, one coat one, strict supervision, refusing the Shanzhai, and starting from me.</description>
     <graphicData>
       <texPath>Things/Item/Resource/XuKeZheng</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -371,8 +371,8 @@
   </ThingDef>
   <ThingDef ParentName="ResourceBase">
     <defName>CIWS_YanJiangYuKouCai</defName>
-    <label>演讲与口才残页</label>
-    <description>演讲与口才残页，在镜子前阅读可以增加交际能力，感谢lolidrop的贴图支持。</description>
+    <label>Speech and eloquence</label>
+    <description>Speech and eloquence pages, reading in front of the mirror can increase the ability to communicate, thanks to lolidrop's picture support.</description>
     <graphicData>
       <texPath>Things/Item/Resource/CIWS_YanJiangYuKouCai</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -392,8 +392,8 @@
   </ThingDef>
   <ThingDef ParentName="ResourceBase">
     <defName>Shimoxi</defName>
-    <label>石墨烯</label>
-    <description>石墨烯粉末，新型材料。</description>
+    <label>Graphene</label>
+    <description>Graphene powder, a new type of material.</description>
     <graphicData>
       <texPath>Things/Item/Resource/Shimoxi</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -445,8 +445,8 @@
   </ThingDef>
   <ThingDef ParentName="ResourceBase">
     <defName>ShimoxiZhiwu</defName>
-    <label>石墨烯织物</label>
-    <description>石墨烯粉末制作的新型织物。</description>
+    <label>Graphene Fabric</label>
+    <description>A new type of fabric made from graphene powder.</description>
     <graphicData>
       <texPath>Things/Item/Resource/Cloth</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>

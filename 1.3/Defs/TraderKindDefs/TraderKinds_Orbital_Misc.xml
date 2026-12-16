@@ -2,7 +2,7 @@
 <Defs>
   <TraderKindDef>
     <defName>CIWS_Orbital_Exotic</defName>
-    <label>近防贸易公司</label>
+    <label>CIWS Trading Company</label>
     <commonality>1</commonality>
     <orbital>true</orbital>
     <stockGenerators>

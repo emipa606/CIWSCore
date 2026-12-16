@@ -3,8 +3,8 @@
   <!--=============== Medicine ====================-->
   <ThingDef ParentName="ResourceBase">
     <defName>CIWSSanQiFen</defName>
-    <label>三七粉</label>
-    <description>“三七粉”是植物三七的根茎制品，是用三七主根打成的粉。</description>
+    <label>notoginseng powder</label>
+    <description>"notoginseng powder" is the rhizomatous products of plant notoginseng, and it is the powder made with notoginseng main roots.</description>
     <thingClass>Medicine</thingClass>
     <graphicData>
       <texPath>Things/Item/Resource/CIWSSanQiFen</texPath>
@@ -35,8 +35,8 @@
   </ThingDef>
   <ThingDef ParentName="ResourceBase">
     <defName>CIWSBaiYaoFen</defName>
-    <label>白药粉</label>
-    <description>用三七粉等材料秘制的粉末，止血效果优秀，虽然不及闪耀世界药物，但是胜在制作方便。</description>
+    <label>white powder</label>
+    <description>With the powder made of Notoginseng powder and other materials, the effect of hemostasis is excellent, although it is less than the sparkling of the world medicine, but it is more convenient to make.</description>
     <thingClass>Medicine</thingClass>
     <graphicData>
       <texPath>Things/Item/Resource/CIWSBaiYaoFen</texPath>

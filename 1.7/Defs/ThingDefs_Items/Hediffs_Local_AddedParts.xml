@@ -2,9 +2,9 @@
 <Defs>
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>CIWSNamiAI</defName>
-    <label>纳米机器人</label>
+    <label>Nanorobots</label>
     <labelNoun>纳米机器人</labelNoun>
-    <description>纳米机器人.</description>
+    <description>Nanobots.</description>
     <descriptionHyperlinks>
       <ThingDef>CIWSNamiAI</ThingDef>
     </descriptionHyperlinks>
@@ -39,8 +39,8 @@
   </HediffDef>
   <ThingDef ParentName="BodyPartBionicBase">
     <defName>CIWSNamiAI</defName>
-    <label>纳米机器人</label>
-    <description>纳米级的通用机器人，在血液中工作，能增强宿主的意识，视觉，操作及血液过滤。</description>
+    <label>Nanorobots</label>
+    <description>Nanoscale general-purpose robots that operate within the bloodstream, enhancing the host’s consciousness, vision, motor functions, and blood filtration.</description>
     <costList>
       <Plasteel>150</Plasteel>
       <ComponentSpacer>40</ComponentSpacer>
@@ -51,9 +51,9 @@
   </ThingDef>
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>CIWSFanyiJiaya</defName>
-    <label>语言翻译假牙</label>
+    <label>Language translation: dentures</label>
     <labelNoun>语言翻译假牙</labelNoun>
-    <description>在一颗普通的假牙里面植入了微型语言翻译设备，砍价利器。</description>
+    <description>A miniature language translation device implanted inside an ordinary false tooth—a powerful tool for haggling.</description>
     <descriptionHyperlinks>
       <ThingDef>CIWSFanyiJiaya</ThingDef>
     </descriptionHyperlinks>
@@ -80,8 +80,8 @@
   </HediffDef>
   <ThingDef ParentName="BodyPartBionicBase">
     <defName>CIWSFanyiJiaya</defName>
-    <label>语言翻译假牙</label>
-    <description>语言翻译假牙.</description>
+    <label>Language translation: dentures</label>
+    <description>Language translation: dentures.</description>
     <costList>
       <Plasteel>150</Plasteel>
       <ComponentSpacer>40</ComponentSpacer>
@@ -92,9 +92,9 @@
   </ThingDef>
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>CIWSZhinengTui</defName>
-    <label>智能仿生腿</label>
+    <label>Smart Bionic Leg</label>
     <labelNoun>智能仿生腿</labelNoun>
-    <description>结合人体工学和罗罗公司出品的MB62引擎制作而成，动力强劲。</description>
+    <description>Designed with ergonomics in mind and powered by Rolls-Royce’s MB62 engine, it delivers powerful performance.</description>
     <descriptionHyperlinks>
       <ThingDef>CIWSZhinengTui</ThingDef>
     </descriptionHyperlinks>
@@ -117,8 +117,8 @@
   </HediffDef>
   <ThingDef ParentName="BodyPartBionicBase">
     <defName>CIWSZhinengTui</defName>
-    <label>智能仿生腿</label>
-    <description>智能仿生腿.</description>
+    <label>Smart Bionic Leg</label>
+    <description>Smart Bionic Leg.</description>
     <costList>
       <Plasteel>150</Plasteel>
       <ComponentSpacer>40</ComponentSpacer>

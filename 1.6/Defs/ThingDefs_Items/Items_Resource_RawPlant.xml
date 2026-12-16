@@ -17,8 +17,8 @@
   </ThingDef>
   <ThingDef ParentName="PlantkaixinRawBase">
     <defName>RawKaixin</defName>
-    <label>开心果</label>
-    <description>开心果，吃了会让人莫名其妙高兴起来。</description>
+    <label>happy fruit</label>
+    <description>happy fruit, eating will make people indescribable happy up.</description>
     <graphicData>
       <texPath>Things/Item/Resource/PlantFoodRaw/CIWSKaiXin</texPath>
     </graphicData>

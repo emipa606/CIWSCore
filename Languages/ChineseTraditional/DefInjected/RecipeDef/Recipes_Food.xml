@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <Make_CIWSVegetarianKibble.label>製作素食粗飼料</Make_CIWSVegetarianKibble.label>
   <Make_CIWSVegetarianKibble.description>用植物原料製作動物粗飼料。</Make_CIWSVegetarianKibble.description>
@@ -12,4 +12,9 @@
   <!-- EN: 正在批量制作素食粗饲料。 -->
   <!-- EN: 制作素食粗饲料 -->
   <!-- EN: 正在制作素食粗饲料。 -->
+  <!-- EN: Batch-Produce Vegetarian Roughage -->
+  <!-- EN: Craft animal roughage using plant-based ingredients. -->
+  <!-- EN: Batch-producing vegetarian roughage. -->
+  <!-- EN: Crafting Vegetarian Roughage -->
+  <!-- EN: Vegetarian roughage is being produced. -->
 </LanguageData>

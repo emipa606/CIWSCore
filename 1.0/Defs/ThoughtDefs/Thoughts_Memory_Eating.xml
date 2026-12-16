@@ -9,8 +9,8 @@
     <stackLimit>1</stackLimit>
     <stages>
       <li>
-        <label>莫名开心</label>
-        <description>突然开心起来，这个果子味道不错。</description>
+        <label>Inexplicable happiness</label>
+        <description>All of a sudden, the fruit tastes good.</description>
         <baseMoodEffect>8</baseMoodEffect>
       </li>
     </stages>

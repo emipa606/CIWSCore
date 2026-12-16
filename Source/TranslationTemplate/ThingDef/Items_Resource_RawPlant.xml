@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <!-- EN: 开心果 -->
-  <RawKaixin.label>开心果</RawKaixin.label>
-  <!-- EN: 开心果，吃了会让人莫名其妙高兴起来。 -->
-  <RawKaixin.description>开心果，吃了会让人莫名其妙高兴起来。</RawKaixin.description>
+  <!-- EN: happy fruit -->
+  <RawKaixin.label>happy fruit</RawKaixin.label>
+  <!-- EN: happy fruit, eating will make people indescribable happy up. -->
+  <RawKaixin.description>happy fruit, eating will make people indescribable happy up.</RawKaixin.description>
 </LanguageData>

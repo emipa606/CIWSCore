@@ -1,75 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <!-- EN: 学习驯兽 -->
-  <LearnAnimals.label>学习驯兽</LearnAnimals.label>
-  <!-- EN: 学习驯兽。 -->
-  <LearnAnimals.description>学习驯兽。</LearnAnimals.description>
-  <!-- EN: 正在学习驯兽。 -->
-  <LearnAnimals.jobString>正在学习驯兽。</LearnAnimals.jobString>
-  <!-- EN: 学习艺术 -->
-  <LearnArtistic.label>学习艺术</LearnArtistic.label>
-  <!-- EN: 学习艺术。 -->
-  <LearnArtistic.description>学习艺术。</LearnArtistic.description>
-  <!-- EN: 正在学习艺术。 -->
-  <LearnArtistic.jobString>正在学习艺术。</LearnArtistic.jobString>
-  <!-- EN: 学习建造 -->
-  <LearnConstruction.label>学习建造</LearnConstruction.label>
-  <!-- EN: 学习建造。 -->
-  <LearnConstruction.description>学习建造。</LearnConstruction.description>
-  <!-- EN: 正在学习建造。 -->
-  <LearnConstruction.jobString>正在学习建造。</LearnConstruction.jobString>
-  <!-- EN: 学习烹饪 -->
-  <LearnCooking.label>学习烹饪</LearnCooking.label>
-  <!-- EN: 学习烹饪。 -->
-  <LearnCooking.description>学习烹饪。</LearnCooking.description>
-  <!-- EN: 正在学习烹饪。 -->
-  <LearnCooking.jobString>正在学习烹饪。</LearnCooking.jobString>
-  <!-- EN: 学习手工 -->
-  <LearnCrafting.label>学习手工</LearnCrafting.label>
-  <!-- EN: 学习手工。 -->
-  <LearnCrafting.description>学习手工。</LearnCrafting.description>
-  <!-- EN: 正在学习手工。 -->
-  <LearnCrafting.jobString>正在学习手工。</LearnCrafting.jobString>
-  <!-- EN: 学习知识 -->
-  <LearnIntellectual.label>学习知识</LearnIntellectual.label>
-  <!-- EN: 学习知识。 -->
-  <LearnIntellectual.description>学习知识。</LearnIntellectual.description>
-  <!-- EN: 正在学习知识。 -->
-  <LearnIntellectual.jobString>正在学习知识。</LearnIntellectual.jobString>
-  <!-- EN: 学习医疗 -->
-  <LearnMedicine.label>学习医疗</LearnMedicine.label>
-  <!-- EN: 学习医疗。 -->
-  <LearnMedicine.description>学习医疗。</LearnMedicine.description>
-  <!-- EN: 正在学习医疗。 -->
-  <LearnMedicine.jobString>正在学习医疗。</LearnMedicine.jobString>
-  <!-- EN: 学习格斗 -->
-  <LearnMelee.label>学习格斗</LearnMelee.label>
-  <!-- EN: 学习格斗。 -->
-  <LearnMelee.description>学习格斗。</LearnMelee.description>
-  <!-- EN: 正在学习格斗。 -->
-  <LearnMelee.jobString>正在学习格斗。</LearnMelee.jobString>
-  <!-- EN: 学习采矿 -->
-  <LearnMining.label>学习采矿</LearnMining.label>
-  <!-- EN: 学习采矿。 -->
-  <LearnMining.description>学习采矿。</LearnMining.description>
-  <!-- EN: 正在学习采矿。 -->
-  <LearnMining.jobString>正在学习采矿。</LearnMining.jobString>
-  <!-- EN: 学习种植 -->
-  <LearnPlants.label>学习种植</LearnPlants.label>
-  <!-- EN: 学习种植。 -->
-  <LearnPlants.description>学习种植。</LearnPlants.description>
-  <!-- EN: 正在学习种植。 -->
-  <LearnPlants.jobString>正在学习种植。</LearnPlants.jobString>
-  <!-- EN: 学习射击 -->
-  <LearnShooting.label>学习射击</LearnShooting.label>
-  <!-- EN: 学习射击。 -->
-  <LearnShooting.description>学习射击。</LearnShooting.description>
-  <!-- EN: 正在学习射击。 -->
-  <LearnShooting.jobString>正在学习射击。</LearnShooting.jobString>
-  <!-- EN: 学习社交 -->
-  <LearnSocial.label>学习社交</LearnSocial.label>
-  <!-- EN: 学习社交。 -->
-  <LearnSocial.description>学习社交。</LearnSocial.description>
-  <!-- EN: 正在学习社交。 -->
-  <LearnSocial.jobString>正在学习社交。</LearnSocial.jobString>
+  <!-- EN: Learn Animal Training -->
+  <LearnAnimals.label>Learn Animal Training</LearnAnimals.label>
+  <!-- EN: Learn Animal Training. -->
+  <LearnAnimals.description>Learn Animal Training.</LearnAnimals.description>
+  <!-- EN: Learning animal training. -->
+  <LearnAnimals.jobString>Learning animal training.</LearnAnimals.jobString>
+  <!-- EN: Learning Art -->
+  <LearnArtistic.label>Learning Art</LearnArtistic.label>
+  <!-- EN: Study art. -->
+  <LearnArtistic.description>Study art.</LearnArtistic.description>
+  <!-- EN: I'm studying art. -->
+  <LearnArtistic.jobString>I'm studying art.</LearnArtistic.jobString>
+  <!-- EN: Learn to Build -->
+  <LearnConstruction.label>Learn to Build</LearnConstruction.label>
+  <!-- EN: Learn to build. -->
+  <LearnConstruction.description>Learn to build.</LearnConstruction.description>
+  <!-- EN: Learning to build. -->
+  <LearnConstruction.jobString>Learning to build.</LearnConstruction.jobString>
+  <!-- EN: Learn to Cook -->
+  <LearnCooking.label>Learn to Cook</LearnCooking.label>
+  <!-- EN: Learn to cook. -->
+  <LearnCooking.description>Learn to cook.</LearnCooking.description>
+  <!-- EN: Learning to cook. -->
+  <LearnCooking.jobString>Learning to cook.</LearnCooking.jobString>
+  <!-- EN: Learning Crafts -->
+  <LearnCrafting.label>Learning Crafts</LearnCrafting.label>
+  <!-- EN: Learn to craft. -->
+  <LearnCrafting.description>Learn to craft.</LearnCrafting.description>
+  <!-- EN: Learning crafting. -->
+  <LearnCrafting.jobString>Learning crafting.</LearnCrafting.jobString>
+  <!-- EN: Learning -->
+  <LearnIntellectual.label>Learning</LearnIntellectual.label>
+  <!-- EN: Learn new things. -->
+  <LearnIntellectual.description>Learn new things.</LearnIntellectual.description>
+  <!-- EN: Learning new things. -->
+  <LearnIntellectual.jobString>Learning new things.</LearnIntellectual.jobString>
+  <!-- EN: Study Medicine -->
+  <LearnMedicine.label>Study Medicine</LearnMedicine.label>
+  <!-- EN: Study medicine. -->
+  <LearnMedicine.description>Study medicine.</LearnMedicine.description>
+  <!-- EN: Currently studying medicine. -->
+  <LearnMedicine.jobString>Currently studying medicine.</LearnMedicine.jobString>
+  <!-- EN: Learn to Fight -->
+  <LearnMelee.label>Learn to Fight</LearnMelee.label>
+  <!-- EN: Learn to fight. -->
+  <LearnMelee.description>Learn to fight.</LearnMelee.description>
+  <!-- EN: Learning to fight. -->
+  <LearnMelee.jobString>Learning to fight.</LearnMelee.jobString>
+  <!-- EN: Learn Mining -->
+  <LearnMining.label>Learn Mining</LearnMining.label>
+  <!-- EN: Learn mining. -->
+  <LearnMining.description>Learn mining.</LearnMining.description>
+  <!-- EN: Learning how to mine. -->
+  <LearnMining.jobString>Learning how to mine.</LearnMining.jobString>
+  <!-- EN: Learn to Grow Crops -->
+  <LearnPlants.label>Learn to Grow Crops</LearnPlants.label>
+  <!-- EN: Learn how to grow crops. -->
+  <LearnPlants.description>Learn how to grow crops.</LearnPlants.description>
+  <!-- EN: Learning how to grow crops. -->
+  <LearnPlants.jobString>Learning how to grow crops.</LearnPlants.jobString>
+  <!-- EN: Learn to Shoot -->
+  <LearnShooting.label>Learn to Shoot</LearnShooting.label>
+  <!-- EN: Learn to shoot. -->
+  <LearnShooting.description>Learn to shoot.</LearnShooting.description>
+  <!-- EN: Learning to shoot. -->
+  <LearnShooting.jobString>Learning to shoot.</LearnShooting.jobString>
+  <!-- EN: Learning Social Skills -->
+  <LearnSocial.label>Learning Social Skills</LearnSocial.label>
+  <!-- EN: Learn social skills. -->
+  <LearnSocial.description>Learn social skills.</LearnSocial.description>
+  <!-- EN: Learning to socialize. -->
+  <LearnSocial.jobString>Learning to socialize.</LearnSocial.jobString>
 </LanguageData>

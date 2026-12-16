@@ -2,7 +2,7 @@
 <Defs>
   <WorkGiverDef>
     <defName>DoBillsCIWSLearn</defName>
-    <label>学习</label>
+    <label>Learning</label>
     <giverClass>WorkGiver_DoBill</giverClass>
     <workType>Research</workType>
     <priorityInType>100</priorityInType>
@@ -10,7 +10,7 @@
       <li>CIWSDesk</li>
     </fixedBillGiverDefs>
     <verb>research</verb>
-    <gerund>学习于</gerund>
+    <gerund>Learned from</gerund>
     <requiredCapacities>
       <li>Manipulation</li>
     </requiredCapacities>

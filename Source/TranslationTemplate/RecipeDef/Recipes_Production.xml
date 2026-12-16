@@ -1,135 +1,135 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <!-- EN: 灌注八号药剂 -->
-  <AddBaHaoYaoJi.label>灌注八号药剂</AddBaHaoYaoJi.label>
-  <!-- EN: 灌注八号药剂。 -->
-  <AddBaHaoYaoJi.description>灌注八号药剂。</AddBaHaoYaoJi.description>
-  <!-- EN: 灌注八号药剂。 -->
-  <AddBaHaoYaoJi.jobString>灌注八号药剂。</AddBaHaoYaoJi.jobString>
-  <!-- EN: 灌注二号药剂 -->
-  <AddErHaoYaoJi.label>灌注二号药剂</AddErHaoYaoJi.label>
-  <!-- EN: 灌注二号药剂。 -->
-  <AddErHaoYaoJi.description>灌注二号药剂。</AddErHaoYaoJi.description>
-  <!-- EN: 灌注二号药剂。 -->
-  <AddErHaoYaoJi.jobString>灌注二号药剂。</AddErHaoYaoJi.jobString>
-  <!-- EN: 灌注三号药剂 -->
-  <AddSanHaoYaoJi.label>灌注三号药剂</AddSanHaoYaoJi.label>
-  <!-- EN: 灌注三号药剂。 -->
-  <AddSanHaoYaoJi.description>灌注三号药剂。</AddSanHaoYaoJi.description>
-  <!-- EN: 灌注三号药剂。 -->
-  <AddSanHaoYaoJi.jobString>灌注三号药剂。</AddSanHaoYaoJi.jobString>
-  <!-- EN: 灌注十一号药剂 -->
-  <AddShiYiHaoYaoJi.label>灌注十一号药剂</AddShiYiHaoYaoJi.label>
-  <!-- EN: 灌注十一号药剂。 -->
-  <AddShiYiHaoYaoJi.description>灌注十一号药剂。</AddShiYiHaoYaoJi.description>
-  <!-- EN: 灌注十一号药剂。 -->
-  <AddShiYiHaoYaoJi.jobString>灌注十一号药剂。</AddShiYiHaoYaoJi.jobString>
-  <!-- EN: 合成氦3燃料 -->
-  <HechengHai3Yetai.label>合成氦3燃料</HechengHai3Yetai.label>
-  <!-- EN: 用铀矿石合成氦3燃料。 -->
-  <HechengHai3Yetai.description>用铀矿石合成氦3燃料。</HechengHai3Yetai.description>
-  <!-- EN: 合成中。 -->
-  <HechengHai3Yetai.jobString>合成中。</HechengHai3Yetai.jobString>
-  <!-- EN: 祈祷应急食物 -->
-  <Make_CIWSNutrition.label>祈祷应急食物</Make_CIWSNutrition.label>
-  <!-- EN: 祈祷应急食物 -->
-  <Make_CIWSNutrition.description>祈祷应急食物</Make_CIWSNutrition.description>
-  <!-- EN: 少女祈祷中. -->
-  <Make_CIWSNutrition.jobString>少女祈祷中.</Make_CIWSNutrition.jobString>
-  <!-- EN: 制作十份大麻烟 -->
-  <Make_CIWSSmokeleaf.label>制作十份大麻烟</Make_CIWSSmokeleaf.label>
-  <!-- EN: 制作十份大麻烟。 -->
-  <Make_CIWSSmokeleaf.description>制作十份大麻烟。</Make_CIWSSmokeleaf.description>
-  <!-- EN: 制作十份大麻烟. -->
-  <Make_CIWSSmokeleaf.jobString>制作十份大麻烟.</Make_CIWSSmokeleaf.jobString>
-  <!-- EN: 提炼八号药剂 -->
-  <MakeBaHaoYaoJi.label>提炼八号药剂</MakeBaHaoYaoJi.label>
-  <!-- EN: 提炼八号药剂。 -->
-  <MakeBaHaoYaoJi.description>提炼八号药剂。</MakeBaHaoYaoJi.description>
-  <!-- EN: 提炼中。 -->
-  <MakeBaHaoYaoJi.jobString>提炼中。</MakeBaHaoYaoJi.jobString>
-  <!-- EN: 锻造核电水泥 -->
-  <MakeCIWS_ShuiNi.label>锻造核电水泥</MakeCIWS_ShuiNi.label>
-  <!-- EN: 使用水泥生料锻造核电水泥。 -->
-  <MakeCIWS_ShuiNi.description>使用水泥生料锻造核电水泥。</MakeCIWS_ShuiNi.description>
-  <!-- EN: 锻造中。 -->
-  <MakeCIWS_ShuiNi.jobString>锻造中。</MakeCIWS_ShuiNi.jobString>
-  <!-- EN: 制作建筑沙 -->
-  <MakeCIWSSandsAny.label>制作建筑沙</MakeCIWSSandsAny.label>
-  <!-- EN: 用石头粉碎制作建筑用沙。 -->
-  <MakeCIWSSandsAny.description>用石头粉碎制作建筑用沙。</MakeCIWSSandsAny.description>
-  <!-- EN: 正在制作建筑沙。 -->
-  <MakeCIWSSandsAny.jobString>正在制作建筑沙。</MakeCIWSSandsAny.jobString>
-  <!-- EN: 提炼二号药剂 -->
-  <MakeErHaoYaoJi.label>提炼二号药剂</MakeErHaoYaoJi.label>
-  <!-- EN: 提炼二号药剂。 -->
-  <MakeErHaoYaoJi.description>提炼二号药剂。</MakeErHaoYaoJi.description>
-  <!-- EN: 提炼中。 -->
-  <MakeErHaoYaoJi.jobString>提炼中。</MakeErHaoYaoJi.jobString>
-  <!-- EN: 用尸体制作复合肥 -->
-  <MakeFuhefei.label>用尸体制作复合肥</MakeFuhefei.label>
-  <!-- EN: 用尸体制作复合肥。 -->
-  <MakeFuhefei.description>用尸体制作复合肥。</MakeFuhefei.description>
-  <!-- EN: 制作中。 -->
-  <MakeFuhefei.jobString>制作中。</MakeFuhefei.jobString>
-  <!-- EN: 提炼氦3燃料 -->
-  <MakeHai3Yetai.label>提炼氦3燃料</MakeHai3Yetai.label>
-  <!-- EN: 用尸体提炼氦3燃料。 -->
-  <MakeHai3Yetai.description>用尸体提炼氦3燃料。</MakeHai3Yetai.description>
-  <!-- EN: 提炼中。 -->
-  <MakeHai3Yetai.jobString>提炼中。</MakeHai3Yetai.jobString>
-  <!-- EN: 用木头制作复合肥 -->
-  <MakeMutoFuhefei.label>用木头制作复合肥</MakeMutoFuhefei.label>
-  <!-- EN: 用木头制作复合肥。 -->
-  <MakeMutoFuhefei.description>用木头制作复合肥。</MakeMutoFuhefei.description>
-  <!-- EN: 制作中。 -->
-  <MakeMutoFuhefei.jobString>制作中。</MakeMutoFuhefei.jobString>
-  <!-- EN: 用大量木头制作复合肥 -->
-  <MakeMutoFuhefeiDa.label>用大量木头制作复合肥</MakeMutoFuhefeiDa.label>
-  <!-- EN: 用大量木头制作复合肥。 -->
-  <MakeMutoFuhefeiDa.description>用大量木头制作复合肥。</MakeMutoFuhefeiDa.description>
-  <!-- EN: 制作中。 -->
-  <MakeMutoFuhefeiDa.jobString>制作中。</MakeMutoFuhefeiDa.jobString>
-  <!-- EN: 提炼三号药剂 -->
-  <MakeSanHaoYaoJi.label>提炼三号药剂</MakeSanHaoYaoJi.label>
-  <!-- EN: 提炼三号药剂。 -->
-  <MakeSanHaoYaoJi.description>提炼三号药剂。</MakeSanHaoYaoJi.description>
-  <!-- EN: 提炼中。 -->
-  <MakeSanHaoYaoJi.jobString>提炼中。</MakeSanHaoYaoJi.jobString>
-  <!-- EN: 制作水泥生料 -->
-  <MakeShengLiao.label>制作水泥生料</MakeShengLiao.label>
-  <!-- EN: 制作水泥生料，用于煅烧核电水泥的原料。 -->
-  <MakeShengLiao.description>制作水泥生料，用于煅烧核电水泥的原料。</MakeShengLiao.description>
-  <!-- EN: 正在制作水泥生料。 -->
-  <MakeShengLiao.jobString>正在制作水泥生料。</MakeShengLiao.jobString>
-  <!-- EN: 提炼石墨烯 -->
-  <MakeShimoxi.label>提炼石墨烯</MakeShimoxi.label>
-  <!-- EN: 提炼石墨烯。 -->
-  <MakeShimoxi.description>提炼石墨烯。</MakeShimoxi.description>
-  <!-- EN: 正在提炼石墨烯。 -->
-  <MakeShimoxi.jobString>正在提炼石墨烯。</MakeShimoxi.jobString>
-  <!-- EN: 批量提炼石墨烯 -->
-  <MakeShimoxiDa.label>批量提炼石墨烯</MakeShimoxiDa.label>
-  <!-- EN: 批量提炼石墨烯。 -->
-  <MakeShimoxiDa.description>批量提炼石墨烯。</MakeShimoxiDa.description>
-  <!-- EN: 正在提炼石墨烯。 -->
-  <MakeShimoxiDa.jobString>正在提炼石墨烯。</MakeShimoxiDa.jobString>
-  <!-- EN: 提炼十一号药剂 -->
-  <MakeShiYiHaoYaoJi.label>提炼十一号药剂</MakeShiYiHaoYaoJi.label>
-  <!-- EN: 提炼十一号药剂。 -->
-  <MakeShiYiHaoYaoJi.description>提炼十一号药剂。</MakeShiYiHaoYaoJi.description>
-  <!-- EN: 提炼中。 -->
-  <MakeShiYiHaoYaoJi.jobString>提炼中。</MakeShiYiHaoYaoJi.jobString>
-  <!-- EN: 制作十份白药粉 -->
-  <MakeTenBaiYaoFen.label>制作十份白药粉</MakeTenBaiYaoFen.label>
-  <!-- EN: 制作十份白药粉。 -->
-  <MakeTenBaiYaoFen.description>制作十份白药粉。</MakeTenBaiYaoFen.description>
-  <!-- EN: 制作中。 -->
-  <MakeTenBaiYaoFen.jobString>制作中。</MakeTenBaiYaoFen.jobString>
-  <!-- EN: 提炼五号药剂 -->
-  <MakeWuHaoYaoJi.label>提炼五号药剂</MakeWuHaoYaoJi.label>
-  <!-- EN: 提炼五号药剂。 -->
-  <MakeWuHaoYaoJi.description>提炼五号药剂。</MakeWuHaoYaoJi.description>
-  <!-- EN: 提炼中。 -->
-  <MakeWuHaoYaoJi.jobString>提炼中。</MakeWuHaoYaoJi.jobString>
+  <!-- EN: Inject Serum No. 8 -->
+  <AddBaHaoYaoJi.label>Inject Serum No. 8</AddBaHaoYaoJi.label>
+  <!-- EN: Administer Serum No. 8. -->
+  <AddBaHaoYaoJi.description>Administer Serum No. 8.</AddBaHaoYaoJi.description>
+  <!-- EN: Administer Serum No. 8. -->
+  <AddBaHaoYaoJi.jobString>Administer Serum No. 8.</AddBaHaoYaoJi.jobString>
+  <!-- EN: Inject Serum No. 2 -->
+  <AddErHaoYaoJi.label>Inject Serum No. 2</AddErHaoYaoJi.label>
+  <!-- EN: Administer Serum No. 2. -->
+  <AddErHaoYaoJi.description>Administer Serum No. 2.</AddErHaoYaoJi.description>
+  <!-- EN: Administer Serum No. 2. -->
+  <AddErHaoYaoJi.jobString>Administer Serum No. 2.</AddErHaoYaoJi.jobString>
+  <!-- EN: Inject Serum No. 3 -->
+  <AddSanHaoYaoJi.label>Inject Serum No. 3</AddSanHaoYaoJi.label>
+  <!-- EN: Administer Serum No. 3. -->
+  <AddSanHaoYaoJi.description>Administer Serum No. 3.</AddSanHaoYaoJi.description>
+  <!-- EN: Administer Serum No. 3. -->
+  <AddSanHaoYaoJi.jobString>Administer Serum No. 3.</AddSanHaoYaoJi.jobString>
+  <!-- EN: Inject Serum No. 11 -->
+  <AddShiYiHaoYaoJi.label>Inject Serum No. 11</AddShiYiHaoYaoJi.label>
+  <!-- EN: Administer Serum No. 11. -->
+  <AddShiYiHaoYaoJi.description>Administer Serum No. 11.</AddShiYiHaoYaoJi.description>
+  <!-- EN: Administer Serum No. 11. -->
+  <AddShiYiHaoYaoJi.jobString>Administer Serum No. 11.</AddShiYiHaoYaoJi.jobString>
+  <!-- EN: synthesis helium 3 fuel -->
+  <HechengHai3Yetai.label>synthesis helium 3 fuel</HechengHai3Yetai.label>
+  <!-- EN: Synthesis of helium 3 fuel with uranium ore. -->
+  <HechengHai3Yetai.description>Synthesis of helium 3 fuel with uranium ore.</HechengHai3Yetai.description>
+  <!-- EN: Synthesis. -->
+  <HechengHai3Yetai.jobString>Synthesis.</HechengHai3Yetai.jobString>
+  <!-- EN: Prayer Emergency Rations -->
+  <Make_CIWSNutrition.label>Prayer Emergency Rations</Make_CIWSNutrition.label>
+  <!-- EN: Prayer Emergency Rations -->
+  <Make_CIWSNutrition.description>Prayer Emergency Rations</Make_CIWSNutrition.description>
+  <!-- EN: A young girl is praying. -->
+  <Make_CIWSNutrition.jobString>A young girl is praying.</Make_CIWSNutrition.jobString>
+  <!-- EN: Make ten joints -->
+  <Make_CIWSSmokeleaf.label>Make ten joints</Make_CIWSSmokeleaf.label>
+  <!-- EN: Make ten joints. -->
+  <Make_CIWSSmokeleaf.description>Make ten joints.</Make_CIWSSmokeleaf.description>
+  <!-- EN: Make ten joints. -->
+  <Make_CIWSSmokeleaf.jobString>Make ten joints.</Make_CIWSSmokeleaf.jobString>
+  <!-- EN: Extract Serum No. 8 -->
+  <MakeBaHaoYaoJi.label>Extract Serum No. 8</MakeBaHaoYaoJi.label>
+  <!-- EN: Brew Potion No. 8. -->
+  <MakeBaHaoYaoJi.description>Brew Potion No. 8.</MakeBaHaoYaoJi.description>
+  <!-- EN: In progress. -->
+  <MakeBaHaoYaoJi.jobString>In progress.</MakeBaHaoYaoJi.jobString>
+  <!-- EN: Forging Nuclear Power Cement -->
+  <MakeCIWS_ShuiNi.label>Forging Nuclear Power Cement</MakeCIWS_ShuiNi.label>
+  <!-- EN: Use cement ore to craft nuclear cement. -->
+  <MakeCIWS_ShuiNi.description>Use cement ore to craft nuclear cement.</MakeCIWS_ShuiNi.description>
+  <!-- EN: Currently being crafted. -->
+  <MakeCIWS_ShuiNi.jobString>Currently being crafted.</MakeCIWS_ShuiNi.jobString>
+  <!-- EN: Building Sand -->
+  <MakeCIWSSandsAny.label>Building Sand</MakeCIWSSandsAny.label>
+  <!-- EN: Use a stone crusher to make construction sand. -->
+  <MakeCIWSSandsAny.description>Use a stone crusher to make construction sand.</MakeCIWSSandsAny.description>
+  <!-- EN: Building sand is currently being produced. -->
+  <MakeCIWSSandsAny.jobString>Building sand is currently being produced.</MakeCIWSSandsAny.jobString>
+  <!-- EN: Extract Potion No. 2 -->
+  <MakeErHaoYaoJi.label>Extract Potion No. 2</MakeErHaoYaoJi.label>
+  <!-- EN: Brew Potion No. 2. -->
+  <MakeErHaoYaoJi.description>Brew Potion No. 2.</MakeErHaoYaoJi.description>
+  <!-- EN: In progress. -->
+  <MakeErHaoYaoJi.jobString>In progress.</MakeErHaoYaoJi.jobString>
+  <!-- EN: make compound fertilizer -->
+  <MakeFuhefei.label>make compound fertilizer</MakeFuhefei.label>
+  <!-- EN: The compound fertilizer is made with the corpse. -->
+  <MakeFuhefei.description>The compound fertilizer is made with the corpse.</MakeFuhefei.description>
+  <!-- EN: making. -->
+  <MakeFuhefei.jobString>making.</MakeFuhefei.jobString>
+  <!-- EN: refine helium 3 fuel -->
+  <MakeHai3Yetai.label>refine helium 3 fuel</MakeHai3Yetai.label>
+  <!-- EN: A corpse is used to extract 3 fuel of helium. -->
+  <MakeHai3Yetai.description>A corpse is used to extract 3 fuel of helium.</MakeHai3Yetai.description>
+  <!-- EN: Refining. -->
+  <MakeHai3Yetai.jobString>Refining.</MakeHai3Yetai.jobString>
+  <!-- EN: Make compound fertilizer using wood -->
+  <MakeMutoFuhefei.label>Make compound fertilizer using wood</MakeMutoFuhefei.label>
+  <!-- EN: Make compound fertilizer from wood. -->
+  <MakeMutoFuhefei.description>Make compound fertilizer from wood.</MakeMutoFuhefei.description>
+  <!-- EN: In progress. -->
+  <MakeMutoFuhefei.jobString>In progress.</MakeMutoFuhefei.jobString>
+  <!-- EN: Make compound fertilizer using a large amount of wood -->
+  <MakeMutoFuhefeiDa.label>Make compound fertilizer using a large amount of wood</MakeMutoFuhefeiDa.label>
+  <!-- EN: Use a large amount of wood to make compound fertilizer. -->
+  <MakeMutoFuhefeiDa.description>Use a large amount of wood to make compound fertilizer.</MakeMutoFuhefeiDa.description>
+  <!-- EN: In progress. -->
+  <MakeMutoFuhefeiDa.jobString>In progress.</MakeMutoFuhefeiDa.jobString>
+  <!-- EN: Extract Potion No. 3 -->
+  <MakeSanHaoYaoJi.label>Extract Potion No. 3</MakeSanHaoYaoJi.label>
+  <!-- EN: Brew Potion No. 3. -->
+  <MakeSanHaoYaoJi.description>Brew Potion No. 3.</MakeSanHaoYaoJi.description>
+  <!-- EN: In progress. -->
+  <MakeSanHaoYaoJi.jobString>In progress.</MakeSanHaoYaoJi.jobString>
+  <!-- EN: Crafting Cement Raw Materials -->
+  <MakeShengLiao.label>Crafting Cement Raw Materials</MakeShengLiao.label>
+  <!-- EN: Craft cement raw material, which is used as a raw material for calcining nuclear cement. -->
+  <MakeShengLiao.description>Craft cement raw material, which is used as a raw material for calcining nuclear cement.</MakeShengLiao.description>
+  <!-- EN: Producing cement raw materials. -->
+  <MakeShengLiao.jobString>Producing cement raw materials.</MakeShengLiao.jobString>
+  <!-- EN: extraction graphene -->
+  <MakeShimoxi.label>extraction graphene</MakeShimoxi.label>
+  <!-- EN: extraction graphene. -->
+  <MakeShimoxi.description>extraction graphene.</MakeShimoxi.description>
+  <!-- EN: extraction. -->
+  <MakeShimoxi.jobString>extraction.</MakeShimoxi.jobString>
+  <!-- EN: Batch Graphene Extraction -->
+  <MakeShimoxiDa.label>Batch Graphene Extraction</MakeShimoxiDa.label>
+  <!-- EN: Batch-refine graphene. -->
+  <MakeShimoxiDa.description>Batch-refine graphene.</MakeShimoxiDa.description>
+  <!-- EN: Graphene is being refined. -->
+  <MakeShimoxiDa.jobString>Graphene is being refined.</MakeShimoxiDa.jobString>
+  <!-- EN: Extracting Potion No. 11 -->
+  <MakeShiYiHaoYaoJi.label>Extracting Potion No. 11</MakeShiYiHaoYaoJi.label>
+  <!-- EN: Brew Potion No. 11. -->
+  <MakeShiYiHaoYaoJi.description>Brew Potion No. 11.</MakeShiYiHaoYaoJi.description>
+  <!-- EN: In progress. -->
+  <MakeShiYiHaoYaoJi.jobString>In progress.</MakeShiYiHaoYaoJi.jobString>
+  <!-- EN: Craft ten units of white powder -->
+  <MakeTenBaiYaoFen.label>Craft ten units of white powder</MakeTenBaiYaoFen.label>
+  <!-- EN: Craft ten units of white powder. -->
+  <MakeTenBaiYaoFen.description>Craft ten units of white powder.</MakeTenBaiYaoFen.description>
+  <!-- EN: In progress. -->
+  <MakeTenBaiYaoFen.jobString>In progress.</MakeTenBaiYaoFen.jobString>
+  <!-- EN: Extract Serum No. 5 -->
+  <MakeWuHaoYaoJi.label>Extract Serum No. 5</MakeWuHaoYaoJi.label>
+  <!-- EN: Brew Potion No. 5. -->
+  <MakeWuHaoYaoJi.description>Brew Potion No. 5.</MakeWuHaoYaoJi.description>
+  <!-- EN: In progress. -->
+  <MakeWuHaoYaoJi.jobString>In progress.</MakeWuHaoYaoJi.jobString>
 </LanguageData>

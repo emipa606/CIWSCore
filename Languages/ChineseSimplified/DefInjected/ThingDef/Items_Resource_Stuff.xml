@@ -59,14 +59,12 @@
   <ShuiNiShengLiao.description>水泥生料。</ShuiNiShengLiao.description>
   <CIWS_ShuiNi.label>水泥</CIWS_ShuiNi.label>
   <CIWS_ShuiNi.description>用于建筑女墙的水泥。</CIWS_ShuiNi.description>
-  <CIWS_ShuiNi.stuffProps.stuffAdjective>水泥</CIWS_ShuiNi.stuffProps.stuffAdjective>
   <CIWS_XuKeZheng.label>生产许可证（白雪公主的新衣）</CIWS_XuKeZheng.label>
   <CIWS_XuKeZheng.description>授权制作白雪公主的新衣，一衣一号，严格监管，拒绝山寨，从我做起。</CIWS_XuKeZheng.description>
   <CIWS_YanJiangYuKouCai.label>演讲与口才残页</CIWS_YanJiangYuKouCai.label>
   <CIWS_YanJiangYuKouCai.description>演讲与口才残页，在镜子前阅读可以增加交际能力，感谢lolidrop的贴图支持。</CIWS_YanJiangYuKouCai.description>
   <Shimoxi.label>石墨烯</Shimoxi.label>
   <Shimoxi.description>石墨烯粉末，新型材料。</Shimoxi.description>
-  <Shimoxi.stuffProps.stuffAdjective>石墨烯</Shimoxi.stuffProps.stuffAdjective>
   <!--<ShengMingErHao.label>二号药剂</ShengMingErHao.label>-->
   <!--<ShengMingErHao.description>二号药剂。</ShengMingErHao.description>-->
   <!--<ShengMingErHao.comps.1.useLabel>饮用</ShengMingErHao.comps.1.useLabel>-->
@@ -109,4 +107,30 @@
   <!-- EN: 五号药剂。 -->
   <!-- EN: 激活 -->
   <WuHaoYaoJi.comps.CompUsable.useLabel>激活</WuHaoYaoJi.comps.CompUsable.useLabel>
+  <!-- EN: Pharmacy No. 4 -->
+  <!-- EN: Potion No. 4. -->
+  <!-- EN: cement -->
+  <!-- EN: For building crownnatural cement. -->
+  <!-- EN: Production license (Snow White's new clothes) -->
+  <!-- EN: Authorize the making of Snow White's new clothes, one coat one, strict supervision, refusing the Shanzhai, and starting from me. -->
+  <!-- EN: Speech and eloquence -->
+  <!-- EN: Speech and eloquence pages, reading in front of the mirror can increase the ability to communicate, thanks to lolidrop's picture support. -->
+  <!-- EN: Building sand -->
+  <!-- EN: A sand made of cement raw material. -->
+  <!-- EN: Pharmacy No. 1 -->
+  <!-- EN: Potion No. 1. -->
+  <!-- EN: compound fertilizer -->
+  <!-- EN: compound fertilizer. -->
+  <!-- EN: Helium 3 fuel tank -->
+  <!-- EN: New energy can be used for nuclear fusion fuel. High pressure is dangerous and difficult to preserve. -->
+  <!-- EN: Pharmacy No. 2 -->
+  <!-- EN: Potion No. 2. -->
+  <!-- EN: Graphene -->
+  <!-- EN: Graphene powder, a new type of material. -->
+  <!-- EN: Pharmacy No. 3 -->
+  <!-- EN: Potion No. 3. -->
+  <!-- EN: cement raw meal -->
+  <!-- EN: Cement raw material. -->
+  <!-- EN: Pharmacy No. 5 -->
+  <!-- EN: Potion No. 5. -->
 </LanguageData>
